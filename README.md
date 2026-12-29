@@ -18,7 +18,7 @@ Two copies of a tiny character model, trained on 498,553 characters of Python so
 | 3 | 2.409 | 2.177 |
 | 4 | 2.400 | 2.187 |
 
-The mixed model takes twice as many training steps for the same number of passes, because most of its batch is shallow. That helps it here too, so not all of the gap comes from the mixing.
+The mixed model takes twice as many training steps for the same number of passes, because most of its batch is shallow. That helps it here too, so not all of the gap comes from the mixing. "The same compute" in the video means these passes through the core. With the first and last block counted too, the mixed model did about 20% more work.
 
 ## Running the loops side by side
 
